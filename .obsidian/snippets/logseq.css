@@ -1,0 +1,15 @@
+/* Hide Logseq-specific properties in Obsidian */
+
+/* Always hide these properties everywhere */
+.metadata-property[data-property-key="hidden"],
+.metadata-property[data-property-key="collapsed"],
+.metadata-property[data-property-key="logseq-only"] {
+    display: none !important;
+}
+
+
+/* Hide Logseq-wrapped properties everywhere in Obsidian */
+.markdown-preview-view .logseq-prop,
+.markdown-source-view .logseq-prop {
+  display: none!important;
+}

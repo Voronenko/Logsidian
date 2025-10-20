@@ -1,0 +1,10 @@
+.ls-block[data-refs-self*="hidden"] {
+  display: none !important;
+}
+
+/* Hide YAML frontmatter in Logseq */
+.page-properties,
+.pre-block:first-child {
+  display: none !important;
+}
+
