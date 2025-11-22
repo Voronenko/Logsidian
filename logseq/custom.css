@@ -8,3 +8,11 @@
   display: none !important;
 }
 
+
+.cp__sidebar-main-content:has(table) {
+  max-width: var(--ls-main-content-max-width-wide);
+}
+
+.max-w-7xl { 
+  max-width: 100%; 
+}

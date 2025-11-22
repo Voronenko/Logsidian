@@ -21,7 +21,7 @@
  :default-templates
  {:journals ""}
 
-:journal/file-name-format "yyyy-MM-dd"
+:journal/file-name-format "yyyy_MM_dd"
 
  ;; Set a custom date format for journal page title
  ;; Example:
