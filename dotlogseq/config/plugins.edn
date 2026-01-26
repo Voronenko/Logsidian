@@ -1,0 +1,7 @@
+{:logseq-markdown-table {:version "v1.8.1", :repo "haydenull/logseq-plugin-markdown-table", :effect false, :theme false}
+ :logseq-mermaid-plugin {:version "v2.0.4", :repo "benjypng/logseq-mermaid-plugin", :effect true, :theme false}
+ :logseq-plantuml-plugin {:version "1.0.3", :repo "cofcool/logseq-plantuml-plugin", :effect false, :theme false}
+ :logseq-awesome-ui {:version "v2.4.0", :repo "yoyurec/logseq-awesome-ui", :effect true, :theme false}
+ :logseq-plugin-template-block-from-toolbar {:version "v1.1.0", :repo "YU000jp/logseq-plugin-template-block-from-toolbar", :effect true, :theme false}
+ :logseq-tags {:version "v0.1.2", :repo "gidongkwon/logseq-plugin-tags", :effect false, :theme false}
+ :logseq-merge-nested-blocks-into-one {:version "v1.2.0", :repo "georgeguimaraes/logseq-plugin-merge-nested-blocks-into-one", :effect false, :theme false}}
