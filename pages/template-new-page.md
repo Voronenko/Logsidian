@@ -1,7 +1,8 @@
 ---
 input-links:
 category: category
-tags: demo
+tags: tag1
+Tags: logseq,tags
 ---
 -
 template:: page-header
